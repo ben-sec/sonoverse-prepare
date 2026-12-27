@@ -1,0 +1,16 @@
+> Example sonoverse.eno. Put it next to site.eno in your Faircamp folder.
+> Faircamp itself ignores this file.
+> Beispiel. Lege die Datei neben die site.eno in deinem Faircamp-Ordner.
+
+> Your artist ID on Sonoverse (lowercase a-z, 0-9 and hyphen)
+artist_id: your-artist-id
+
+> Your ownership code from Sonoverse. It proves the site is yours.
+ownership_code: MP-XXXX-XXXX-XXXX
+
+> Length of the free preview in seconds (0 = no preview)
+preview_seconds: 60
+
+genres:
+- Electronic
+- Ambient

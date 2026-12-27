@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# Ergebnisordner und Schlüssel nie einchecken / never commit output folders or keys
+sonoverse-package/
+sonoverse-paket/
+.schluessel/
+.stream/
+verbindung.json

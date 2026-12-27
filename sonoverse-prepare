@@ -1,0 +1,3 @@
+#!/bin/sh
+# Aufruf: ./sonoverse-prepare --site ... --build ... [--out ...]  
+exec python3 -I "$(dirname "$0")/generator/sonoverse_paket.py" "$@"
