@@ -50,7 +50,7 @@ Das Tool spricht Deutsch, wenn dein System auf Deutsch eingestellt ist, sonst En
 ## Anleitung
 
 Schritt für Schritt, auch ohne Technikwissen:
-[Deutsch](docs/sonoverse-prepare-anleitung-de.docx) · [English](docs/sonoverse-prepare-guide-en.docx)
+[Deutsch](docs/sonoverse-prepare-anleitung-de.md) · [English](docs/sonoverse-prepare-guide-en.md)
 
 ## Wichtig
 

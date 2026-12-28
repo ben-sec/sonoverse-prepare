@@ -47,7 +47,7 @@ The tool speaks English, or German if your system language is German.
 ## Guide
 
 A step-by-step guide for artists without technical knowledge:
-[English](docs/sonoverse-prepare-guide-en.docx) · [Deutsch](docs/sonoverse-prepare-anleitung-de.docx)
+[English](docs/sonoverse-prepare-guide-en.md) · [Deutsch](docs/sonoverse-prepare-anleitung-de.md)
 
 ## Important
 
