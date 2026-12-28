@@ -6,7 +6,7 @@ sonoverse-prepare bereitet eine fertig gebaute [Faircamp](https://simonrepp.com/
 [Sonoverse](https://sonoverse.org) vor und lädt sie auf Wunsch auf deinen Server. Deine Musik bleibt auf deinem
 eigenen Server. Sonoverse zeigt sie im Katalog und spielt sie im eigenen Player ab.
 
-Für jedes Release stellt das Werkzeug eine Frage: **„Möchtest du die Songs schützen?“**
+Für jedes Release stellt das Tool eine Frage: **„Möchtest du die Songs schützen?“**
 
 - **Nein (Standard):** Deine Seite bleibt, wie sie ist. Sonoverse spielt die vorhandenen Dateien deiner
   Faircamp-Seite direkt ab.
@@ -36,7 +36,7 @@ Dein Faircamp-Ordner und dein Build werden nur gelesen und nie verändert.
    ./sonoverse-prepare --site ~/faircamp/meine-seite --build ~/faircamp/build --out ~/sonoverse-paket
    ```
 
-4. Beantworte die Fragen. Am Ende bietet das Werkzeug an, die Seite hochzuladen (FTP mit TLS oder SSH). Es
+4. Beantworte die Fragen. Am Ende bietet das Tool an, die Seite hochzuladen (FTP mit TLS oder SSH). Es
    zeigt vorher, was es hochlädt und löscht, und legt erst nach deinem Ja los. Passwörter werden nie
    gespeichert.
 5. Klicke in „Mein Artist Studio“ auf sonoverse.org auf „Jetzt einlesen“.
@@ -45,7 +45,7 @@ Optionen: `--protect none|all|<release>,…` (ohne Fragen), `--upload` (ohne Rü
 `--upload-only` (fertiges Paket nur hochladen), `--new-keys`, `--lang en|de`. Mehr mit
 `./sonoverse-prepare --help`. Die deutschen Optionsnamen (`--schuetzen`, `--nur-hochladen` …) gehen auch.
 
-Das Werkzeug spricht Deutsch, wenn dein System auf Deutsch eingestellt ist, sonst Englisch.
+Das Tool spricht Deutsch, wenn dein System auf Deutsch eingestellt ist, sonst Englisch.
 
 ## Anleitung
 
